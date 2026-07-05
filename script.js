@@ -4,18 +4,6 @@
 
 document.addEventListener('DOMContentLoaded', () => {
 
-  /* ===== LOADER ===== */
-  const loader = document.getElementById('loader');
-  window.addEventListener('load', () => {
-    setTimeout(() => {
-      loader.classList.add('hidden');
-      document.body.style.overflow = '';
-      animateSkillBars();
-      animateEduBars();
-    }, 2000);
-  });
-  document.body.style.overflow = 'hidden';
-
   /* ===== CURSOR GLOW ===== */
   const cursorGlow = document.getElementById('cursorGlow');
   const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
@@ -222,14 +210,16 @@ document.addEventListener('DOMContentLoaded', () => {
   /* ===== CERTIFICATE MODAL ===== */
   const certData = {
     cert1: { icon: '<i class="fab fa-java"></i>', title: 'Core Java Programming', platform: 'Coursera - Learn Quest', year: '2024', image: 'assets/core java .jpeg' },
-    cert2: { icon: '<i class="fas fa-brain"></i>', title: 'Introduction to Artificial Intelligence', platform: 'Coursera - IBM', year: '2025', image: 'assets/Intro (AI).jpeg' },
     cert3: { icon: '<i class="fab fa-react"></i>', title: 'OCI Foundation Associate', platform: 'Oracle', year: '2025', image: 'assets/OCI.jpeg' },
     cert4: { icon: '<i class="fas fa-database"></i>', title: 'Power Bi Data Analyst Associate (PL-300)', platform: 'Microsoft', year: '2026', image: 'assets/PL-300.jpeg' },
     cert5: { icon: '<i class="fas fa-code-branch"></i>', title: 'Data Analytics with Python', platform: 'NPTEL', year: '2025', image: 'assets/NPTEL - DA.jpeg' },
     cert6: { icon: '<i class="fas fa-network-wired"></i>', title: 'Cloud Computing', platform: 'NPTEL', year: '2025', image: 'assets/NPTEL - CC.jpeg' },
     cert7: { icon: '<i class="fas fa-chart-line"></i>', title: 'Tableau Data Analytics', platform: 'Tableau', year: '2026', image: 'assets/tableu.jpeg' },
     cert8: { icon: '<i class="fas fa-industry"></i>', title: 'Celonis Process Mining', platform: 'Celonis', year: '2025', image: 'assets/celoni Process Mining.jpeg' },
-    cert9: { icon: '<i class="fas fa-briefcase"></i>', title: 'GWC Internship Completion', platform: 'GWC Data.Ai', year: '2025', image: 'assets/GWC Internship completion.jpeg' },
+
+    cert10: { icon: '<i class="fab fa-aws"></i>', title: 'AWS Certified Cloud Practitioner', platform: 'Amazon Web Services', year: '2026', image: 'assets/AWS%20Certified%20Cloud%20Practitioner%20certificate_page-0001.jpg' },
+    cert11: { icon: '<i class="fas fa-database"></i>', title: 'OCI Data Science Professional', platform: 'Oracle', year: '2026', image: 'assets/OCI%20DATA%20SCIENCE.jpg' },
+
   };
   const modal = document.getElementById('certModal');
   const modalImage = document.getElementById('modalImage');
