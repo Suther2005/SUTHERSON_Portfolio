@@ -4,796 +4,1203 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sutherson R. | Aspiring Java Software Engineer &amp; Full Stack Developer</title>
   <meta name="description"
-    content="SUTHERSONR - Computer Science Engineering Student & Software Developer at KSR Institute For Engineering And Technology" />
-  <meta name="keywords" content="SUTHERSONR, CSE, Portfolio, Software Developer, Java, DSA, KSR Institute" />
-  <meta name="author" content="SUTHERSON R" />
-  <meta name="theme-color" content="#f5a623" />
-  <title>SUTHERSON R | CSE Portfolio</title>
+    content="Portfolio of Sutherson R., final-year B.E. Computer Science and Engineering student at K.S.R. Institute for Engineering and Technology (2027). Aspiring Java Developer, Java Full Stack Developer, and Associate Software Engineer." />
+  <meta name="keywords"
+    content="Sutherson R., Java Developer, Software Engineer, Java Full Stack Developer, Spring Boot, Computer Science Engineering, K.S.R. Institute for Engineering and Technology" />
+  <meta name="author" content="Sutherson R." />
+  <meta name="theme-color" content="#0a0a0f" />
 
-  <!-- Google Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Sutherson R. | Aspiring Java Software Engineer" />
+  <meta property="og:description"
+    content="Final-year Computer Science and Engineering student building practical Java, Spring Boot, SQL, and web applications. Open to internships and entry-level software engineering roles." />
+  <meta property="og:image" content="assets/webp/profile.webp" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Sutherson R. | Aspiring Java Software Engineer" />
+  <meta name="twitter:description"
+    content="Final-year CSE student (2027) targeting Java Developer, Java Full Stack Developer, and Associate Software Engineer roles." />
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap"
-    rel="stylesheet">
-
-  <!-- Font Awesome -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
-
-  <!-- AOS Scroll Animations -->
-  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Syne:wght@700;800&display=swap"
+    rel="stylesheet" />
 
   <link rel="stylesheet" href="style.css" />
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Sutherson R.",
+    "jobTitle": "Aspiring Java Software Engineer",
+    "description": "Final-year B.E. Computer Science and Engineering student targeting Java Developer, Java Full Stack Developer, and Associate Software Engineer roles.",
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "K.S.R. Institute for Engineering and Technology"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "addressRegion": "Tamil Nadu",
+      "addressCountry": "IN"
+    },
+    "sameAs": [
+      "https://github.com/Suther2005",
+      "https://www.linkedin.com/in/sutherson-r/"
+    ]
+  }
+  </script>
 </head>
 
 <body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
 
-  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+  <!-- ===== 1. NAVIGATION ===== -->
+  <header>
+    <nav class="navbar" id="navbar" aria-label="Primary navigation">
+      <div class="nav-inner">
+        <a href="#home" class="nav-logo">SUTHERSON <span class="accent">R.</span></a>
 
-  <!-- ===== NAVBAR ===== -->
-  <nav class="navbar" id="navbar">
-    <a href="#home" class="nav-logo">SUTHERSON<span class="accent"> R</span></a>
-    <ul class="nav-links" id="navLinks">
-      <li><a href="#home" class="nav-link active">Home</a></li>
-      <li><a href="#about" class="nav-link">About</a></li>
-      <li><a href="#skills" class="nav-link">Skills</a></li>
-      <li><a href="#experience" class="nav-link">Experience</a></li>
-      <li><a href="#projects" class="nav-link">Projects</a></li>
-      <li><a href="#education" class="nav-link">Education</a></li>
-      <li><a href="#certificates" class="nav-link">Certs</a></li>
-      <li><a href="#contact" class="nav-link">Contact</a></li>
-    </ul>
-    <div class="nav-actions">
-      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
-        <i class="fas fa-moon" id="themeIcon"></i>
-      </button>
-      <button class="hamburger" id="hamburger" aria-label="Menu">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
-  </nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#certificates" class="nav-link">Certifications</a></li>
+          <li><a href="#achievements" class="nav-link">Achievements</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+          <span class="nav-indicator" id="navIndicator" aria-hidden="true"></span>
+        </ul>
 
-  <!-- ===== HERO SECTION ===== -->
-  <section class="hero" id="home">
-    <div class="hero-bg">
-      <div class="grid-lines"></div>
-      <div class="blob blob-1"></div>
-      <div class="blob blob-2"></div>
-      <div class="blob blob-3"></div>
-    </div>
-    <div class="hero-content">
-      <div class="hero-text">
-        <div class="hero-badge" data-aos="fade-down" data-aos-delay="200">
-          <span class="badge-dot"></span> Open to Opportunities
-        </div>
-        <h1 class="hero-name" data-aos="fade-up" data-aos-delay="300">
-          SUTHERSON<span class="accent"> R</span>
-        </h1>
-        <div class="hero-title" data-aos="fade-up" data-aos-delay="450">
-          <span class="title-static">I'm a </span>
-          <span class="typed-wrapper">
-            <span class="typed-text" id="typedText"></span>
-            <span class="typed-cursor">|</span>
-          </span>
-        </div>
-        <p class="hero-tagline" data-aos="fade-up" data-aos-delay="550">
-          I’m an enthusiastic, self-motivated individual who loves learning new things and has a solid foundation in
-          coding and data analytics.
-        </p>
-        <div class="hero-btns" data-aos="fade-up" data-aos-delay="650">
-          <a href="assets/SUTHERSON_Resume.pdf" class="btn btn-primary" download="SUTHERSON_Resume.pdf">
-            <i class="fas fa-download"></i> Download Resume
-          </a>
-          <a href="#projects" class="btn btn-outline">
-            <i class="fas fa-code"></i> View Projects
-          </a>
-        </div>
-        <div class="hero-socials" data-aos="fade-up" data-aos-delay="750">
-          <a href="https://www.linkedin.com/in/sutherson-r/" target="_blank" rel="noopener noreferrer"
-            class="social-icon" aria-label="LinkedIn">
-            <i class="fab fa-linkedin-in"></i>
-          </a>
-          <a href="https://github.com/Suther2005" target="_blank" rel="noopener noreferrer" class="social-icon"
-            aria-label="GitHub">
-            <i class="fab fa-github"></i>
-          </a>
-          <a href="https://www.instagram.com/call_me_sutherson" target="_blank" rel="noopener noreferrer"
-            class="social-icon" aria-label="Instagram">
-            <i class="fab fa-instagram"></i>
-          </a>
-          <a href="mailto:rsutherson800@gmail.com" class="social-icon" aria-label="Email">
-            <i class="fas fa-envelope"></i>
-          </a>
+        <div class="nav-actions">
+          <button type="button" class="icon-btn" id="themeToggle" aria-label="Switch to light theme" aria-pressed="false">
+            <svg id="themeIconSun" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" />
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+            </svg>
+            <svg id="themeIconMoon" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" style="display:none" aria-hidden="true">
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+            </svg>
+          </button>
+
+          <button type="button" class="hamburger" id="hamburger" aria-label="Open navigation menu" aria-expanded="false"
+            aria-controls="navLinks">
+            <span></span><span></span><span></span>
+          </button>
         </div>
       </div>
-    </div>
-    <div class="scroll-indicator" data-aos="fade-up" data-aos-delay="900">
-      <span>Scroll Down</span>
-      <div class="scroll-line">
-        <div class="scroll-dot"></div>
-      </div>
-    </div>
-  </section>
+    </nav>
+  </header>
 
-  <!-- ===== ABOUT SECTION ===== -->
-  <section class="section about" id="about">
-    <div class="container">
-      <div class="section-header" data-aos="fade-up">
-        <span class="section-label">Who Am I</span>
-        <h2 class="section-title">About <span class="accent">Me</span></h2>
-      </div>
-      <div class="about-grid">
-        <div class="about-visual" data-aos="fade-right" data-aos-delay="200">
-          <div class="about-card-img">
-            <img src="assets/profile.jpeg" alt="SUTHERSONR Profile" class="profile-photo large" loading="lazy">
+  <main id="main-content">
+    <!-- ===== 1. HOME ===== -->
+    <section class="hero" id="home" aria-labelledby="hero-heading">
+      <div class="container hero-layout">
+        <div>
+          <div class="hero-badge hero-anim" style="--stagger-i:0">
+            <span class="badge-dot" aria-hidden="true"></span>
+            <span>Open to Opportunities</span>
           </div>
-          <div class="about-stats">
-            <div class="stat-item" data-aos="flip-up" data-aos-delay="300">
-              <span class="stat-num">3+</span>
-              <span class="stat-label">Projects</span>
-            </div>
-            <div class="stat-item" data-aos="flip-up" data-aos-delay="400">
-              <span class="stat-num">8+</span>
-              <span class="stat-label">Certifications</span>
-            </div>
-            <div class="stat-item" data-aos="flip-up" data-aos-delay="500">
-              <span class="stat-num">2+</span>
-              <span class="stat-label">Internships</span>
-            </div>
-          </div>
-        </div>
-        <div class="about-content" data-aos="fade-left" data-aos-delay="200">
-          <h3 class="about-greeting">Hello! I'm <span class="accent">SUTHERSON R</span></h3>
-          <p class="about-para">
-            I’m an enthusiastic and self-motivated individual who loves learning new things and has a solid foundation
-            in coding and data analytics. I am eager to absorb knowledge and harness the power of technology to drive
-            innovative solutions.
+
+          <h1 class="hero-name hero-anim" style="--stagger-i:1" id="hero-heading">SUTHERSON <span class="accent">R.</span></h1>
+          <p class="hero-role hero-anim" style="--stagger-i:2">Aspiring Java Software Engineer</p>
+          <p class="hero-tagline hero-anim" style="--stagger-i:3">
+            Final-year Computer Science and Engineering student with working knowledge of Java, SQL and web
+            technologies, building practical software applications and strengthening backend development skills.
           </p>
-          <p class="about-para">
-            I believe learning is a lifelong journey, and I constantly seek opportunities to expand my skill set and
-            stay up to date with the latest trends and technologies in the IT industry.
+
+          <div class="hero-metrics hero-anim" style="--stagger-i:4" aria-label="Key academic and certification highlights">
+            <span class="hero-metric">
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                <path d="M6 12v5c3 3 9 3 12 0v-5" />
+              </svg>
+              CGPA: 8.05/10
+            </span>
+            <span class="hero-metric">
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="18" rx="2" />
+                <path d="M16 2v4M8 2v4M3 10h18" />
+              </svg>
+              Graduation: 2027
+            </span>
+            <span class="hero-metric">
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="12" cy="8" r="6" />
+                <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11" />
+              </svg>
+              AWS Certified Cloud Practitioner
+            </span>
+          </div>
+
+          <div class="hero-actions hero-anim" style="--stagger-i:5">
+            <a href="#projects" class="btn btn-primary">
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <polyline points="16 18 22 12 16 6" />
+                <polyline points="8 6 2 12 8 18" />
+              </svg>
+              View Projects
+            </a>
+            <a href="assets/SUTHERSON_Resume.pdf" class="btn btn-outline" download="SUTHERSON_Resume.pdf">
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
+              Download Resume
+            </a>
+
+            <div class="hero-socials">
+              <a href="https://github.com/Suther2005" target="_blank" rel="noopener noreferrer" class="icon-btn"
+                aria-label="GitHub profile (opens in new tab)">
+                <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.69-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.75 2.68 1.24 3.33.95.1-.74.4-1.24.73-1.53-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a10.96 10.96 0 0 1 5.77 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.59.24 2.76.12 3.05.74.8 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z" />
+                </svg>
+              </a>
+              <a href="https://www.linkedin.com/in/sutherson-r/" target="_blank" rel="noopener noreferrer" class="icon-btn"
+                aria-label="LinkedIn profile (opens in new tab)">
+                <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3D Floating Developer Workspace -->
+        <div class="hero-workspace" id="heroWorkspace" aria-hidden="true">
+          <div class="ws-ambient-glow"></div>
+          <div class="ws-orbit-ring ring-1"></div>
+          <div class="ws-orbit-ring ring-2"></div>
+
+          <div class="ws-scene" id="wsScene">
+            <div class="ws-editor-card">
+              <div class="ws-editor-header">
+                <div class="ws-dots">
+                  <span></span><span></span><span></span>
+                </div>
+                <span class="ws-filename">PortfolioService.java</span>
+                <span class="ws-lang-pill">Java 17</span>
+              </div>
+              <pre class="ws-code"><code><span class="code-line" style="--line-i:0"><span class="c-ann">@RestController</span></span><span class="code-line" style="--line-i:1"><span class="c-kw">public class</span> <span class="c-cls">EngineerProfile</span> {</span><span class="code-line" style="--line-i:2"> </span><span class="code-line" style="--line-i:3">  <span class="c-kw">private final</span> String role =</span><span class="code-line" style="--line-i:4">    <span class="c-str">"Java Software Engineer"</span>;</span><span class="code-line" style="--line-i:5"> </span><span class="code-line" style="--line-i:6">  <span class="c-ann">@GetMapping</span>(<span class="c-str">"/status"</span>)</span><span class="code-line" style="--line-i:7">  <span class="c-kw">public</span> String <span class="c-fn">ready</span>() {</span><span class="code-line" style="--line-i:8">    <span class="c-kw">return</span> <span class="c-str">"Open to Opportunities"</span>;<span class="ws-cursor" aria-hidden="true"></span></span><span class="code-line" style="--line-i:9">  }</span><span class="code-line" style="--line-i:10">}</span></code></pre>
+            </div>
+
+            <div class="ws-float-badge badge-java">
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M18 8h1a4 4 0 0 1 0 8h-1" />
+                <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z" />
+                <line x1="6" y1="1" x2="6" y2="4" />
+                <line x1="10" y1="1" x2="10" y2="4" />
+                <line x1="14" y1="1" x2="14" y2="4" />
+              </svg>
+              <span>Java</span>
+            </div>
+
+            <div class="ws-float-badge badge-spring">
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+              </svg>
+              <span>Spring Boot</span>
+            </div>
+
+            <div class="ws-float-badge badge-mysql">
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <ellipse cx="12" cy="5" rx="9" ry="3" />
+                <path d="M3 5v14c0 1.66 4.03 3 9 3s9-1.34 9-3V5" />
+                <path d="M3 12c0 1.66 4.03 3 9 3s9-1.34 9-3" />
+              </svg>
+              <span>MySQL</span>
+            </div>
+
+            <div class="ws-float-badge badge-github">
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.69-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.75 2.68 1.24 3.33.95.1-.74.4-1.24.73-1.53-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a10.96 10.96 0 0 1 5.77 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.59.24 2.76.12 3.05.74.8 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z" />
+              </svg>
+              <span>GitHub</span>
+            </div>
+
+            <div class="ws-float-badge badge-aws">
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z" />
+              </svg>
+              <span>AWS</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 2. ABOUT ===== -->
+    <section class="section" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Profile</span>
+          <h2 class="section-title" id="about-heading">About <span class="accent">Me</span></h2>
+        </div>
+
+        <div class="about-grid reveal">
+          <div class="about-photo-wrap">
+            <picture>
+              <source srcset="assets/webp/profile.webp" type="image/webp" />
+              <img src="assets/profile.jpeg" alt="Portrait of Sutherson R." width="282" height="363" loading="lazy" />
+            </picture>
+          </div>
+
+          <div class="about-copy">
+            <h3>Hello! I'm <span class="accent">Sutherson R.</span></h3>
+            <p>
+              I am a final-year B.E. Computer Science and Engineering student at K.S.R. Institute for Engineering and
+              Technology, graduating in April 2027. My focus is on building reliable software applications with Java,
+              SQL, and modern web technologies while strengthening my backend engineering fundamentals.
+            </p>
+            <p>
+              I enjoy breaking down practical problems, configuring and testing full-stack workflows, and learning core
+              computer science concepts including object-oriented programming, relational databases, and cloud
+              fundamentals. I am actively seeking software engineering internships and entry-level opportunities.
+            </p>
+
+            <div class="about-facts">
+              <div class="fact-box">
+                <span class="fact-label">Target Roles</span>
+                <span class="fact-value">Java Developer, Java Full Stack Developer, Associate Software Engineer</span>
+              </div>
+              <div class="fact-box">
+                <span class="fact-label">College</span>
+                <span class="fact-value">K.S.R. Institute for Engineering and Technology</span>
+              </div>
+              <div class="fact-box">
+                <span class="fact-label">Location</span>
+                <span class="fact-value">Tamil Nadu, India</span>
+              </div>
+              <div class="fact-box">
+                <span class="fact-label">Availability</span>
+                <span class="fact-value">Open to Internships &amp; Entry-Level Roles</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 3. SKILLS ===== -->
+    <section class="section section-alt" id="skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Core Capabilities</span>
+          <h2 class="section-title" id="skills-heading">Technical <span class="accent">Skills</span></h2>
+          <p class="section-subtitle">
+            Organized by engineering domain with honest proficiency levels: Working Knowledge, Foundational Knowledge, and Project Exposure.
           </p>
-          <div class="about-info-grid">
-            <div class="info-item">
-              <span class="info-label"><i class="fas fa-graduation-cap"></i> College</span>
-              <span class="info-value">KSR Institute For Engineering And Technology</span>
+        </div>
+
+        <div class="skills-filter" role="group" aria-label="Filter skills by category">
+          <button type="button" class="filter-btn active" data-cat="all" aria-pressed="true">All</button>
+          <button type="button" class="filter-btn" data-cat="core-dev" aria-pressed="false">Programming &amp; CS</button>
+          <button type="button" class="filter-btn" data-cat="backend-db" aria-pressed="false">Backend &amp; Database</button>
+          <button type="button" class="filter-btn" data-cat="frontend-tools" aria-pressed="false">Frontend &amp; Tools</button>
+          <button type="button" class="filter-btn" data-cat="additional" aria-pressed="false">Cloud &amp; Analytics</button>
+        </div>
+
+        <div class="skills-categories-grid">
+          <article class="skill-group-card reveal" data-cat="core-dev">
+            <h3 class="skill-group-title">Programming</h3>
+            <div class="skill-items">
+              <div class="skill-row"><span class="skill-label">Java</span><span class="skill-level level-working">Working Knowledge</span></div>
+              <div class="skill-row"><span class="skill-label">SQL</span><span class="skill-level level-working">Working Knowledge</span></div>
+              <div class="skill-row"><span class="skill-label">Python</span><span class="skill-level level-foundational">Foundational Knowledge</span></div>
             </div>
-            <div class="info-item">
-              <span class="info-label"><i class="fas fa-map-marker-alt"></i> Location</span>
-              <span class="info-value">Tamil Nadu, India</span>
+          </article>
+
+          <article class="skill-group-card reveal" data-cat="backend-db">
+            <h3 class="skill-group-title">Backend</h3>
+            <div class="skill-items">
+              <div class="skill-row"><span class="skill-label">Spring Boot</span><span class="skill-level level-exposure">Project Exposure</span></div>
+              <div class="skill-row"><span class="skill-label">REST API Fundamentals</span><span class="skill-level level-foundational">Foundational Knowledge</span></div>
+              <div class="skill-row"><span class="skill-label">JPA</span><span class="skill-level level-exposure">Project Exposure</span></div>
             </div>
-            <div class="info-item">
-              <span class="info-label"><i class="fas fa-code"></i> Department</span>
-              <span class="info-value">Computer Science Engineering</span>
+          </article>
+
+          <article class="skill-group-card bento-wide reveal" data-cat="frontend-tools">
+            <h3 class="skill-group-title">Frontend</h3>
+            <div class="skill-items">
+              <div class="skill-row"><span class="skill-label">HTML</span><span class="skill-level level-working">Working Knowledge</span></div>
+              <div class="skill-row"><span class="skill-label">CSS</span><span class="skill-level level-working">Working Knowledge</span></div>
+              <div class="skill-row"><span class="skill-label">React</span><span class="skill-level level-exposure">Project Exposure</span></div>
+              <div class="skill-row"><span class="skill-label">Thymeleaf</span><span class="skill-level level-exposure">Project Exposure</span></div>
             </div>
-            <div class="info-item">
-              <span class="info-label"><i class="fas fa-briefcase"></i> Status</span>
-              <span class="info-value">Open to Internships & Placements</span>
+          </article>
+
+          <article class="skill-group-card reveal" data-cat="backend-db">
+            <h3 class="skill-group-title">Database</h3>
+            <div class="skill-items">
+              <div class="skill-row"><span class="skill-label">MySQL</span><span class="skill-level level-working">Working Knowledge</span></div>
             </div>
-          </div>
-          <a href="#contact" class="btn btn-primary mt-20">
-            <i class="fas fa-paper-plane"></i> Let's Connect
-          </a>
+          </article>
+
+          <article class="skill-group-card bento-wide reveal" data-cat="core-dev">
+            <h3 class="skill-group-title">Computer Science</h3>
+            <div class="skill-items">
+              <div class="skill-row"><span class="skill-label">OOP</span><span class="skill-level level-working">Working Knowledge</span></div>
+              <div class="skill-row"><span class="skill-label">Collections</span><span class="skill-level level-working">Working Knowledge</span></div>
+              <div class="skill-row"><span class="skill-label">Exception Handling</span><span class="skill-level level-working">Working Knowledge</span></div>
+              <div class="skill-row"><span class="skill-label">DBMS</span><span class="skill-level level-working">Working Knowledge</span></div>
+              <div class="skill-row"><span class="skill-label">DSA Fundamentals</span><span class="skill-level level-foundational">Foundational Knowledge</span></div>
+            </div>
+          </article>
+
+          <article class="skill-group-card bento-wide reveal" data-cat="frontend-tools">
+            <h3 class="skill-group-title">Development Tools</h3>
+            <div class="skill-items">
+              <div class="skill-row"><span class="skill-label">Git</span><span class="skill-level level-working">Working Knowledge</span></div>
+              <div class="skill-row"><span class="skill-label">GitHub</span><span class="skill-level level-working">Working Knowledge</span></div>
+              <div class="skill-row"><span class="skill-label">VS Code</span><span class="skill-level level-working">Working Knowledge</span></div>
+              <div class="skill-row"><span class="skill-label">Maven</span><span class="skill-level level-exposure">Project Exposure</span></div>
+            </div>
+          </article>
+
+          <article class="skill-group-card bento-wide reveal" data-cat="additional">
+            <h3 class="skill-group-title">Additional Skills</h3>
+            <div class="skill-items">
+              <div class="skill-row"><span class="skill-label">AWS Cloud Fundamentals</span><span class="skill-level level-foundational">Foundational Knowledge</span></div>
+              <div class="skill-row"><span class="skill-label">Power BI</span><span class="skill-level level-working">Working Knowledge</span></div>
+              <div class="skill-row"><span class="skill-label">Excel</span><span class="skill-level level-working">Working Knowledge</span></div>
+            </div>
+          </article>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ===== SKILLS SECTION ===== -->
-  <section class="section skills" id="skills">
-    <div class="container">
-      <div class="section-header" data-aos="fade-up">
-        <span class="section-label">What I Know</span>
-        <h2 class="section-title">My <span class="accent">Skills</span></h2>
-      </div>
-      <div class="skills-categories" data-aos="fade-up" data-aos-delay="100">
-        <button class="skill-cat-btn active" data-cat="all">All</button>
-        <button class="skill-cat-btn" data-cat="languages">Languages</button>
-        <button class="skill-cat-btn" data-cat="web">Data Analytics</button>
-        <button class="skill-cat-btn" data-cat="tools">BI Tools</button>
-        <button class="skill-cat-btn" data-cat="core">Data Concepts</button>
-      </div>
-      <div class="skills-grid">
-
-        <!-- Languages -->
-        <div class="skill-card" data-cat="languages" data-aos="fade-up" data-aos-delay="100">
-          <div class="skill-icon"><i class="fab fa-python"></i></div>
-          <h4 class="skill-name">Python</h4>
-          <div class="skill-bar">
-            <div class="skill-fill" data-width="85"></div>
-          </div>
-          <span class="skill-pct">85%</span>
-        </div>
-        <div class="skill-card" data-cat="languages" data-aos="fade-up" data-aos-delay="150">
-          <div class="skill-icon"><i class="fas fa-database"></i></div>
-          <h4 class="skill-name">SQL</h4>
-          <div class="skill-bar">
-            <div class="skill-fill" data-width="82"></div>
-          </div>
-          <span class="skill-pct">82%</span>
-        </div>
-        <div class="skill-card" data-cat="languages" data-aos="fade-up" data-aos-delay="200">
-          <div class="skill-icon"><i class="fab fa-java"></i></div>
-          <h4 class="skill-name">Java</h4>
-          <div class="skill-bar">
-            <div class="skill-fill" data-width="72"></div>
-          </div>
-          <span class="skill-pct">72%</span>
+    <!-- ===== 4. PROJECTS ===== -->
+    <section class="section" id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Selected Work</span>
+          <h2 class="section-title" id="projects-heading">Featured <span class="accent">Projects</span></h2>
+          <p class="section-subtitle">
+            Software applications and a final-year research prototype with verified technical results and repository links.
+          </p>
         </div>
 
-        <!-- Data Analytics -->
-        <div class="skill-card" data-cat="web" data-aos="fade-up" data-aos-delay="100">
-          <div class="skill-icon"><i class="fas fa-broom"></i></div>
-          <h4 class="skill-name">Data Cleaning</h4>
-          <div class="skill-bar">
-            <div class="skill-fill" data-width="84"></div>
-          </div>
-          <span class="skill-pct">84%</span>
-        </div>
-        <div class="skill-card" data-cat="web" data-aos="fade-up" data-aos-delay="150">
-          <div class="skill-icon"><i class="fas fa-chart-line"></i></div>
-          <h4 class="skill-name">Exploratory Data Analysis</h4>
-          <div class="skill-bar">
-            <div class="skill-fill" data-width="86"></div>
-          </div>
-          <span class="skill-pct">86%</span>
-        </div>
-        <div class="skill-card" data-cat="web" data-aos="fade-up" data-aos-delay="200">
-          <div class="skill-icon"><i class="fas fa-chart-pie"></i></div>
-          <h4 class="skill-name">Data Visualization</h4>
-          <div class="skill-bar">
-            <div class="skill-fill" data-width="88"></div>
-          </div>
-          <span class="skill-pct">88%</span>
-        </div>
-
-
-        <!-- BI Tools -->
-        <div class="skill-card" data-cat="tools" data-aos="fade-up" data-aos-delay="150">
-          <div class="skill-icon"><i class="fas fa-file-excel"></i></div>
-          <h4 class="skill-name">Excel</h4>
-          <div class="skill-bar">
-            <div class="skill-fill" data-width="88"></div>
-          </div>
-          <span class="skill-pct">88%</span>
-        </div>
-        <div class="skill-card" data-cat="tools" data-aos="fade-up" data-aos-delay="100">
-          <div class="skill-icon"><i class="fas fa-chart-bar"></i></div>
-          <h4 class="skill-name">Power BI</h4>
-          <div class="skill-bar">
-            <div class="skill-fill" data-width="90"></div>
-          </div>
-          <span class="skill-pct">85%</span>
-        </div>
-        <div class="skill-card" data-cat="tools" data-aos="fade-up" data-aos-delay="200">
-          <div class="skill-icon"><i class="fas fa-book-open"></i></div>
-          <h4 class="skill-name">Jupyter Notebook</h4>
-          <div class="skill-bar">
-            <div class="skill-fill" data-width="82"></div>
-          </div>
-          <span class="skill-pct">82%</span>
-        </div>
-
-        <!-- Data Concepts -->
-        <div class="skill-card" data-cat="core" data-aos="fade-up" data-aos-delay="100">
-          <div class="skill-icon"><i class="fas fa-square-root-alt"></i></div>
-          <h4 class="skill-name">Statistics & Probability</h4>
-          <div class="skill-bar">
-            <div class="skill-fill" data-width="80"></div>
-          </div>
-          <span class="skill-pct">80%</span>
-        </div>
-        <div class="skill-card" data-cat="core" data-aos="fade-up" data-aos-delay="150">
-          <div class="skill-icon"><i class="fas fa-chart-column"></i></div>
-          <h4 class="skill-name">KPI Reporting</h4>
-          <div class="skill-bar">
-            <div class="skill-fill" data-width="84"></div>
-          </div>
-          <span class="skill-pct">84%</span>
-        </div>
-        <div class="skill-card" data-cat="core" data-aos="fade-up" data-aos-delay="200">
-          <div class="skill-icon"><i class="fas fa-robot"></i></div>
-          <h4 class="skill-name">Machine Learning Basics</h4>
-          <div class="skill-bar">
-            <div class="skill-fill" data-width="76"></div>
-          </div>
-          <span class="skill-pct">76%</span>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== EXPERIENCE SECTION ===== -->
-  <section class="section experience" id="experience">
-    <div class="container">
-      <div class="section-header" data-aos="fade-up">
-        <span class="section-label">Work History</span>
-        <h2 class="section-title">My <span class="accent">Experience</span></h2>
-      </div>
-      <div class="timeline">
-
-        <div class="timeline-item" data-aos="fade-right" data-aos-delay="100">
-          <div class="timeline-dot"><i class="fas fa-briefcase"></i></div>
-          <div class="timeline-card">
-            <div class="tl-header">
-              <div>
-                <h3 class="tl-role">Data Analytics Intern</h3>
-                <p class="tl-company"><i class="fas fa-building"></i> GWC Data.Ai </p>
-              </div>
-              <div class="tl-meta">
-                <span class="tl-date"><i class="fas fa-calendar"></i> Jun 2024 – jul 2024</span>
-                <span class="tl-location"><i class="fas fa-map-pin"></i> Hosur, Tamil Nadu</span>
+        <div class="projects-stack">
+          <!-- Project 1: Employee Management System -->
+          <article class="project-card reveal">
+            <div class="project-media">
+              <div class="project-placeholder-panel">
+                <span class="placeholder-kicker">Java Web Application</span>
+                <p class="placeholder-headline">Employee Management System</p>
+                <div class="placeholder-stats">
+                  <span class="placeholder-stat">CRUD Operations</span>
+                  <span class="placeholder-stat">Relational DB</span>
+                  <span class="placeholder-stat">MVC Architecture</span>
+                </div>
               </div>
             </div>
-            <ul class="tl-points">
-              <li>Analyzed structured datasets to identify trends and actionable insights.</li>
-              <li>Prepared analytical reports to support business decision-making.</li>
-              <li>Worked with Excel, SQL, and Python for data cleaning and processing.</li>
-              <li>Built and evaluated machine learning models using real-world datasets.</li>
-            </ul>
-
-            <div class="tl-tags">
-              <span class="tl-tag">Python</span>
-              <span class="tl-tag">SQL</span>
-              <span class="tl-tag">Excel</span>
-              <span class="tl-tag">Power BI</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="timeline-item" data-aos="fade-left" data-aos-delay="200">
-          <div class="timeline-dot"><i class="fas fa-laptop-code"></i></div>
-          <div class="timeline-card">
-            <div class="tl-header">
-              <div>
-                <h3 class="tl-role">Artificial Intelligence Intern</h3>
-                <p class="tl-company"><i class="fas fa-building"></i> YHILLS </p>
+            <div class="project-content">
+              <div class="project-top">
+                <span class="project-type">Project 01 &middot; Java Web Application</span>
               </div>
-              <div class="tl-meta">
-                <span class="tl-date"><i class="fas fa-calendar"></i> 2024</span>
-                <span class="tl-location"><i class="fas fa-map-pin"></i> Online </span>
+              <h3 class="project-title">Employee Management System</h3>
+              <p class="project-summary">
+                A Java-based web application for managing employee records through CRUD operations and relational database integration.
+              </p>
+
+              <div class="detail-block">
+                <h4>Key Features</h4>
+                <ul class="detail-list">
+                  <li>Create, read, update, and delete employee records.</li>
+                  <li>Relational database persistence using JPA and MySQL.</li>
+                  <li>Server-rendered HTML views via Thymeleaf.</li>
+                </ul>
               </div>
-            </div>
-            <ul class="tl-points">
-              <li>Built an employee salary prediction model using real-world datasets.</li>
-              <li>Performed data preprocessing, cleaning, and feature engineering.</li>
-              <li>Applied validation techniques to improve model accuracy and performance.</li>
-              <li>Worked on end-to-end ML workflow from data preparation to model evaluation.</li>
-            </ul>
 
-            <div class="tl-tags">
-              <span class="tl-tag">Python</span>
-              <span class="tl-tag">Machine Learning</span>
-              <span class="tl-tag">Data Preprocessing</span>
-              <span class="tl-tag">Model Evaluation</span>
-            </div>
-          </div>
-        </div>
+              <div class="tech-tags" aria-label="Technologies used">
+                <span class="tech-tag">Java</span>
+                <span class="tech-tag">Spring Boot</span>
+                <span class="tech-tag">Thymeleaf</span>
+                <span class="tech-tag">JPA</span>
+                <span class="tech-tag">MySQL</span>
+                <span class="tech-tag">Maven</span>
+              </div>
 
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== PROJECTS SECTION ===== -->
-  <section class="section projects" id="projects">
-    <div class="container">
-      <div class="section-header" data-aos="fade-up">
-        <span class="section-label">What I Built</span>
-        <h2 class="section-title">Featured <span class="accent">Projects</span></h2>
-      </div>
-      <div class="projects-grid">
-
-        <!-- Project 1 -->
-        <div class="project-card" data-aos="fade-up" data-aos-delay="100">
-          <div class="project-img">
-            <img src="assets/Turmeric%20proj.png" alt="TurmeriCare Dashboard" class="project-thumb"
-              style="object-fit: cover;">
-            <div class="project-overlay">
-              <!-- <a href="#" class="overlay-btn"><i class="fas fa-external-link-alt"></i> Live Demo</a> -->
-              <a href="https://github.com/Suther2005/Turmeric" target="_blank" rel="noopener noreferrer"
-                class="overlay-btn ghost"><i class="fab fa-github"></i> GitHub</a>
-            </div>
-          </div>
-          <div class="project-body">
-            <div class="project-number">01</div>
-            <h3 class="project-title">TurmeriCare AI Crop Monitor</h3>
-            <p class="project-desc">
-              An intelligent, full-stack agricultural platform for real-time turmeric crop disease detection, soil health analysis, and smart farming recommendations. Features YOLOv8 and Swin Transformer AI pipelines, and auto-generated PDF health reports.
-            </p>
-            <div class="project-tech">
-              <span>React</span><span>Flask</span><span>Python</span><span>Swin Transformer</span><span>YOLOv8</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Project 2 -->
-        <div class="project-card featured" data-aos="fade-up" data-aos-delay="200">
-          <div class="project-img">
-            <img src="assets/Employee%20Management.png" alt="Employee Management System" class="project-thumb"
-              style="object-fit: cover;">
-            <div class="project-overlay">
-              <!-- <a href="#" class="overlay-btn"><i class="fas fa-external-link-alt"></i> Live Demo</a> -->
-              <a href="https://github.com/Suther2005/Employee-Management" target="_blank" rel="noopener noreferrer"
-                class="overlay-btn ghost"><i class="fab fa-github"></i> GitHub</a>
-            </div>
-          </div>
-          <div class="project-body">
-            <div class="project-number">02</div>
-            <h3 class="project-title">Employee Management System</h3>
-            <p class="project-desc">
-              A full-stack web application for managing employee records, attendance, and performance analytics.
-              Features JWT authentication, real-time updates, and an intuitive admin dashboard.
-            </p>
-            <div class="project-tech">
-              <span>Java</span><span>Spring Boot</span><span>React</span><span>MySQL</span><span>JWT</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Project 3 -->
-        <div class="project-card" data-aos="fade-up" data-aos-delay="300">
-          <div class="project-img">
-            <img src="assets/EMP%20PRED.png" alt="Employee Salary Prediction Model" class="project-thumb"
-              style="object-fit: cover;">
-            <div class="project-overlay">
-              <a href="https://github.com/Suther2005/employee-salary-prediction" target="_blank" rel="noopener noreferrer" class="overlay-btn ghost"><i class="fab fa-github"></i> GitHub</a>
-            </div>
-          </div>
-          <div class="project-body">
-            <div class="project-number">03</div>
-            <h3 class="project-title">Employee Salary Prediction Model</h3>
-            <p class="project-desc">
-              A machine learning model built to predict employee salaries accurately based on historical HR data, experience, and performance metrics. Built during my YHILLS internship.
-            </p>
-            <div class="project-tech">
-              <span>Python</span><span>Scikit-Learn</span><span>Pandas</span><span>Machine Learning</span>
-            </div>
-          </div>
-        </div>
-
-      </div>
-      <div class="projects-cta" data-aos="fade-up">
-        <a href="https://github.com/Suther2005" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
-          <i class="fab fa-github"></i> View All on GitHub
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== EDUCATION SECTION ===== -->
-  <section class="section education" id="education">
-    <div class="container">
-      <div class="section-header" data-aos="fade-up">
-        <span class="section-label">Academic Background</span>
-        <h2 class="section-title">My <span class="accent">Education</span></h2>
-      </div>
-      <div class="edu-grid">
-
-        <div class="edu-card" data-aos="flip-left" data-aos-delay="100">
-          <div class="edu-icon"><i class="fas fa-university"></i></div>
-          <div class="edu-badge">Current</div>
-          <h3 class="edu-degree">B.E. Computer Science Engineering</h3>
-          <p class="edu-institution">KSR Institute For Engineering And Technology</p>
-          <p class="edu-location"><i class="fas fa-map-pin"></i> Tiruchengode, Tamil Nadu</p>
-          <div class="edu-meta">
-            <span><i class="fas fa-calendar"></i> 2023 – 2027</span>
-            <span class="edu-score"><i class="fas fa-star"></i> CGPA: 8.08 / 10</span>
-          </div>
-          <div class="edu-progress-bar">
-            <div class="edu-progress-fill" data-width="82"></div>
-          </div>
-        </div>
-
-        <div class="edu-card" data-aos="flip-left" data-aos-delay="200">
-          <div class="edu-icon"><i class="fas fa-school"></i></div>
-          <h3 class="edu-degree">Higher Secondary (12th Grade)</h3>
-          <p class="edu-institution">Jayarrajesh Matric.Hr.Sec.School</p>
-          <p class="edu-location"><i class="fas fa-map-pin"></i> Thisaiyanvilai,Tamil Nadu</p>
-          <div class="edu-meta">
-            <span><i class="fas fa-calendar"></i> Completed 2023</span>
-            <span class="edu-score"><i class="fas fa-star"></i> 83%</span>
-          </div>
-          <p class="edu-board"><i class="fas fa-award"></i> State Board (Tamil Nadu)</p>
-          <div class="edu-progress-bar">
-            <div class="edu-progress-fill" data-width="87"></div>
-          </div>
-        </div>
-
-        <div class="edu-card" data-aos="flip-left" data-aos-delay="300">
-          <div class="edu-icon"><i class="fas fa-book-open"></i></div>
-          <h3 class="edu-degree">SSLC (10th Grade)</h3>
-          <p class="edu-institution">Jayarrajesh Matric.Hr.Sec.School</p>
-          <p class="edu-location"><i class="fas fa-map-pin"></i> Thisaiyanvilai, Tamil Nadu</p>
-          <div class="edu-meta">
-            <span><i class="fas fa-calendar"></i> Completed 2021</span>
-            <span class="edu-score"><i class="fas fa-star"></i> All Pass </span>
-          </div>
-          <p class="edu-board"><i class="fas fa-award"></i> State Board (Tamil Nadu)</p>
-          <div class="edu-progress-bar">
-            <div class="edu-progress-fill" data-width="91"></div>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== CERTIFICATES SECTION ===== -->
-  <section class="section certificates" id="certificates">
-    <div class="container">
-      <div class="section-header" data-aos="fade-up">
-        <span class="section-label">Achievements</span>
-        <h2 class="section-title">My <span class="accent">Certificates</span></h2>
-      </div>
-      <div class="certs-grid">
-
-        <div class="cert-card" data-aos="zoom-in" data-aos-delay="100" onclick="openModal('cert1')">
-          <div class="cert-img cert-img-1">
-            <img src="assets/core java .jpeg" alt="Core Java Programming Certificate" loading="lazy">
-          </div>
-
-          <div class="cert-body">
-            <h4 class="cert-title">Core Java Programming</h4>
-            <p class="cert-platform"><i class="fas fa-certificate"></i> Coursera - Learn Quest</p>
-            <span class="cert-year">2024</span>
-          </div>
-
-          <div class="cert-hover-overlay">
-            <i class="fas fa-search-plus"></i> View Certificate
-          </div>
-        </div>
-
-        <div class="cert-card" data-aos="zoom-in" data-aos-delay="200" onclick="openModal('cert3')">
-          <div class="cert-img cert-img-3">
-            <img src="assets/OCI.jpeg" alt="OCI Foundation Associate Certificate" loading="lazy">
-          </div>
-          <div class="cert-body">
-            <h4 class="cert-title">OCI Foundation Associate</h4>
-            <p class="cert-platform"><i class="fas fa-certificate"></i> Oracle </p>
-            <span class="cert-year">2025</span>
-          </div>
-          <div class="cert-hover-overlay"><i class="fas fa-search-plus"></i> View Certificate</div>
-        </div>
-
-        <div class="cert-card" data-aos="zoom-in" data-aos-delay="250" onclick="openModal('cert4')">
-          <div class="cert-img cert-img-4">
-            <img src="assets/PL-300.jpeg" alt="Power Bi Data Analyst Associate (PL-300) Certificate" loading="lazy">
-          </div>
-          <div class="cert-body">
-            <h4 class="cert-title">Power Bi Data Analyst Associate (PL-300) </h4>
-            <p class="cert-platform"><i class="fas fa-certificate"></i> Microsoft</p>
-            <span class="cert-year">2026</span>
-          </div>
-          <div class="cert-hover-overlay"><i class="fas fa-search-plus"></i> View Certificate</div>
-        </div>
-
-        <div class="cert-card" data-aos="zoom-in" data-aos-delay="300" onclick="openModal('cert5')">
-          <div class="cert-img cert-img-5">
-            <img src="assets/NPTEL - DA.jpeg" alt="Data Analytics with Python Certificate" loading="lazy">
-          </div>
-          <div class="cert-body">
-            <h4 class="cert-title">Data Analytics with Python </h4>
-            <p class="cert-platform"><i class="fas fa-certificate"></i> NPTEL</p>
-            <span class="cert-year">2025</span>
-          </div>
-          <div class="cert-hover-overlay"><i class="fas fa-search-plus"></i> View Certificate</div>
-        </div>
-
-        <div class="cert-card" data-aos="zoom-in" data-aos-delay="350" onclick="openModal('cert6')">
-          <div class="cert-img cert-img-6">
-            <img src="assets/NPTEL - CC.jpeg" alt="Cloud Computing Certificate" loading="lazy">
-          </div>
-          <div class="cert-body">
-            <h4 class="cert-title">Cloud Computing</h4>
-            <p class="cert-platform"><i class="fas fa-certificate"></i> NPTEL</p>
-            <span class="cert-year">2025</span>
-          </div>
-          <div class="cert-hover-overlay"><i class="fas fa-search-plus"></i> View Certificate</div>
-        </div>
-
-        <div class="cert-card" data-aos="zoom-in" data-aos-delay="400" onclick="openModal('cert7')">
-          <div class="cert-img cert-img-7">
-            <img src="assets/tableu.jpeg" alt="Tableau Certificate" loading="lazy">
-          </div>
-          <div class="cert-body">
-            <h4 class="cert-title">Tableau Data Analytics</h4>
-            <p class="cert-platform"><i class="fas fa-certificate"></i> Tableau</p>
-            <span class="cert-year">2026</span>
-          </div>
-          <div class="cert-hover-overlay"><i class="fas fa-search-plus"></i> View Certificate</div>
-        </div>
-
-        <div class="cert-card" data-aos="zoom-in" data-aos-delay="450" onclick="openModal('cert8')">
-          <div class="cert-img cert-img-8">
-            <img src="assets/celoni Process Mining.jpeg" alt="Celonis Process Mining Certificate" loading="lazy">
-          </div>
-          <div class="cert-body">
-            <h4 class="cert-title">Celonis Process Mining</h4>
-            <p class="cert-platform"><i class="fas fa-certificate"></i> Celonis </p>
-            <span class="cert-year">2025</span>
-          </div>
-          <div class="cert-hover-overlay"><i class="fas fa-search-plus"></i> View Certificate</div>
-        </div>
-
-        <div class="cert-card" data-aos="zoom-in" data-aos-delay="550" onclick="openModal('cert10')">
-          <div class="cert-img cert-img-9">
-            <img src="assets/AWS%20Certified%20Cloud%20Practitioner%20certificate_page-0001.jpg"
-              alt="AWS Certified Cloud Practitioner Certificate" loading="lazy">
-          </div>
-          <div class="cert-body">
-            <h4 class="cert-title">AWS Certified Cloud Practitioner</h4>
-            <p class="cert-platform"><i class="fas fa-certificate"></i> Amazon Web Services</p>
-            <span class="cert-year">2026</span>
-          </div>
-          <div class="cert-hover-overlay"><i class="fas fa-search-plus"></i> View Certificate</div>
-        </div>
-
-        <div class="cert-card" data-aos="zoom-in" data-aos-delay="600" onclick="openModal('cert11')">
-          <div class="cert-img cert-img-9">
-            <img src="assets/OCI%20DATA%20SCIENCE.jpg" alt="OCI Data Science Certificate" loading="lazy">
-          </div>
-          <div class="cert-body">
-            <h4 class="cert-title">OCI Data Science Professional</h4>
-            <p class="cert-platform"><i class="fas fa-certificate"></i> Oracle</p>
-            <span class="cert-year">2026</span>
-          </div>
-          <div class="cert-hover-overlay"><i class="fas fa-search-plus"></i> View Certificate</div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- Certificate Modal -->
-  <div class="modal-overlay" id="certModal" onclick="closeModal()">
-    <div class="modal-box" onclick="event.stopPropagation()">
-      <button class="modal-close" onclick="closeModal()"><i class="fas fa-times"></i></button>
-      <div class="modal-cert-preview" id="modalContent">
-        <img id="modalImage" class="modal-cert-image" alt="Certificate Preview" />
-        <div class="modal-cert-icon" id="modalIcon"></div>
-        <h3 id="modalTitle"></h3>
-        <p id="modalPlatform"></p>
-        <span id="modalYear" class="cert-year"></span>
-      </div>
-    </div>
-  </div>
-
-  <!-- ===== CONTACT SECTION ===== -->
-  <section class="section contact" id="contact">
-    <div class="container">
-      <div class="section-header" data-aos="fade-up">
-        <span class="section-label">Get In Touch</span>
-        <h2 class="section-title">Contact <span class="accent">Me</span></h2>
-      </div>
-      <div class="contact-grid">
-        <div class="contact-info" data-aos="fade-right" data-aos-delay="100">
-          <h3 class="contact-heading">Let's Build Something <span class="accent">Together</span></h3>
-          <p class="contact-para">Whether it's a project, an internship, or just a technical discussion — I'm always
-            open to new connections and conversations. Drop a message and I'll get back to you!</p>
-          <div class="contact-details">
-            <div class="contact-item">
-              <div class="ci-icon"><i class="fas fa-envelope"></i></div>
-              <div>
-                <span class="ci-label">Email</span>
-                <a href="mailto:rsutherson800@gmail.com" class="ci-value">rsutherson800@gmail.com</a>
+              <div class="project-footer">
+                <a href="https://github.com/Suther2005/Employee-Management" target="_blank" rel="noopener noreferrer"
+                  class="btn btn-outline btn-sm">
+                  <svg class="icon-sm" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.69-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.75 2.68 1.24 3.33.95.1-.74.4-1.24.73-1.53-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a10.96 10.96 0 0 1 5.77 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.59.24 2.76.12 3.05.74.8 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z" />
+                  </svg>
+                  GitHub Repository
+                </a>
               </div>
             </div>
-            <div class="contact-item">
-              <div class="ci-icon"><i class="fas fa-map-marker-alt"></i></div>
-              <div>
-                <span class="ci-label">Location</span>
-                <span class="ci-value">Thisaiyanvilai, Tamil Nadu, India</span>
+          </article>
+
+          <!-- Project 2: Saviopzi -->
+          <article class="project-card reveal">
+            <div class="project-media">
+              <div class="project-placeholder-panel">
+                <span class="placeholder-kicker">Full Stack Platform</span>
+                <p class="placeholder-headline">Saviopzi &mdash; Placement Preparation</p>
+                <div class="placeholder-stats">
+                  <span class="placeholder-stat">1,502 Resources</span>
+                  <span class="placeholder-stat">English &amp; Tamil</span>
+                  <span class="placeholder-stat">5 Prep Tracks</span>
+                </div>
               </div>
             </div>
-            <div class="contact-item">
-              <div class="ci-icon"><i class="fas fa-clock"></i></div>
-              <div>
-                <span class="ci-label">Response Time</span>
-                <span class="ci-value">Within 24 hours</span>
+            <div class="project-content">
+              <div class="project-top">
+                <span class="project-type">Project 02 &middot; Full Stack Platform</span>
+              </div>
+              <h3 class="project-title">Saviopzi &mdash; Placement Preparation Platform</h3>
+              <p class="project-summary">
+                A bilingual full-stack platform that organizes placement preparation resources for students.
+              </p>
+
+              <div class="detail-block">
+                <h4>Key Features</h4>
+                <ul class="detail-list">
+                  <li>Topic-based organization across aptitude, reasoning, programming, technical, and HR interview preparation.</li>
+                  <li>Bilingual English and Tamil learning content in the updated 1,502-resource version.</li>
+                </ul>
+              </div>
+
+              <div class="tech-tags" aria-label="Technologies used">
+                <span class="tech-tag">React</span>
+                <span class="tech-tag">Spring Boot</span>
+                <span class="tech-tag">MySQL</span>
+              </div>
+
+              <div class="project-footer">
+                <a href="https://github.com/Suther2005/Saviopzi" target="_blank" rel="noopener noreferrer"
+                  class="btn btn-outline btn-sm">
+                  <svg class="icon-sm" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.69-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.75 2.68 1.24 3.33.95.1-.74.4-1.24.73-1.53-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a10.96 10.96 0 0 1 5.77 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.59.24 2.76.12 3.05.74.8 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z" />
+                  </svg>
+                  GitHub &mdash; Earlier Version
+                </a>
               </div>
             </div>
-          </div>
-          <div class="contact-socials">
-            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-icon"><i
-                class="fab fa-linkedin-in"></i></a>
-            <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-icon"><i
-                class="fab fa-github"></i></a>
-            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-icon"><i
-                class="fab fa-instagram"></i></a>
-            <a href="mailto:rsutherson800@gmail.com" class="social-icon"><i class="fas fa-envelope"></i></a>
-          </div>
+          </article>
+
+          <!-- Project 3: TurmeriCare -->
+          <article class="project-card reveal">
+            <div class="project-media">
+              <div class="project-placeholder-panel">
+                <span class="placeholder-kicker">Final-Year Research Prototype</span>
+                <p class="placeholder-headline">TurmeriCare &mdash; Leaf Disease Detection</p>
+                <div class="placeholder-stats">
+                  <span class="placeholder-stat">99.22% Accuracy</span>
+                  <span class="placeholder-stat">99.23% F1-Score</span>
+                  <span class="placeholder-stat">862 Images &middot; 4 Classes</span>
+                </div>
+              </div>
+            </div>
+            <div class="project-content">
+              <div class="project-top">
+                <span class="project-type">Project 03 &middot; Final-Year Research Prototype</span>
+              </div>
+              <h3 class="project-title">TurmeriCare &mdash; Environment-Aware Turmeric Leaf Disease Detection</h3>
+              <p class="project-summary">
+                A final-year research prototype combining leaf verification, disease classification, environmental risk assessment, and bilingual farming recommendations.
+              </p>
+
+              <div class="detail-block">
+                <h4>Technical Architecture &amp; Verified Results</h4>
+                <ul class="detail-list">
+                  <li>MobileNetV3-Small leaf verification and Mahalanobis-distance out-of-distribution detection.</li>
+                  <li>EfficientNet-B0 and MobileNetV2 hybrid classification across Aphids, Leaf Blotch, Leaf Spot, and Healthy (128/129 internal test split).</li>
+                  <li>Weather-based first-action adaptation for Leaf Blotch with bilingual guidance.</li>
+                  <li>Academic research prototype evaluated on an internal test dataset, achieving 99.22% classification accuracy.</li>
+                </ul>
+              </div>
+
+              <div class="tech-tags" aria-label="Technologies used">
+                <span class="tech-tag">React</span>
+                <span class="tech-tag">FastAPI</span>
+                <span class="tech-tag">MobileNetV3-Small</span>
+                <span class="tech-tag">EfficientNet-B0</span>
+                <span class="tech-tag">MobileNetV2</span>
+                <span class="tech-tag">Python</span>
+              </div>
+
+              <div class="project-footer">
+                <a href="https://github.com/Suther2005/Turmeric_FY_Project" target="_blank" rel="noopener noreferrer"
+                  class="btn btn-outline btn-sm">
+                  <svg class="icon-sm" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.69-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.75 2.68 1.24 3.33.95.1-.74.4-1.24.73-1.53-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a10.96 10.96 0 0 1 5.77 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.59.24 2.76.12 3.05.74.8 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z" />
+                  </svg>
+                  GitHub Repository
+                </a>
+              </div>
+            </div>
+          </article>
         </div>
-        <div class="contact-form-area" data-aos="fade-left" data-aos-delay="200">
-          <form class="contact-form" id="contactForm" novalidate>
-            <div class="form-group">
-              <label for="name">Full Name</label>
-              <input type="text" id="name" name="name" placeholder="Your name" required />
-              <span class="form-error" id="nameError"></span>
+      </div>
+    </section>
+
+    <!-- ===== 5. EXPERIENCE ===== -->
+    <section class="section section-alt" id="experience" aria-labelledby="experience-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Internships &amp; Training</span>
+          <h2 class="section-title" id="experience-heading">Work <span class="accent">Experience</span></h2>
+        </div>
+
+        <div class="exp-list">
+          <article class="exp-card intern-flip-card reveal">
+            <div class="intern-flip-inner">
+              <div class="intern-flip-front">
+                <div class="exp-header">
+                  <h3 class="exp-role">Data Analyst Intern</h3>
+                  <p class="exp-company">GWC Data.AI</p>
+                  <div class="exp-meta">
+                    <span>15 July 2024 &ndash; 29 July 2024</span>
+                    <span>Hosur, Tamil Nadu</span>
+                  </div>
+                </div>
+                <ul class="detail-list" style="margin-bottom:16px;">
+                  <li>Created Power BI dashboards and visual reports.</li>
+                  <li>Performed data cleaning and preprocessing.</li>
+                  <li>Worked with Excel and SQL.</li>
+                  <li>Imported and analyzed structured datasets.</li>
+                </ul>
+                <div class="intern-front-footer">
+                  <div class="tech-tags">
+                    <span class="tech-tag">Power BI</span>
+                    <span class="tech-tag">SQL</span>
+                    <span class="tech-tag">Excel</span>
+                    <span class="tech-tag">Data Cleaning</span>
+                  </div>
+                  <button type="button" class="intern-flip-btn" aria-expanded="false"
+                    aria-label="Flip card to view GWC Data.AI internship certificate">
+                    View Certificate &#8635;
+                  </button>
+                </div>
+              </div>
+
+              <div class="intern-flip-back" aria-hidden="true">
+                <div class="intern-back-top">
+                  <span class="intern-back-title">GWC Data.AI Certificate</span>
+                  <button type="button" class="intern-flip-btn intern-flip-back-btn" tabindex="-1">
+                    &#8634; Flip Back
+                  </button>
+                </div>
+                <div class="intern-back-media">
+                  <img class="intern-cert-img" src="assets/webp/gwc-internship-completion.webp"
+                    alt="GWC Data.AI Data Analyst Internship Completion certificate" width="1131" height="1600"
+                    loading="lazy" />
+                </div>
+                <div class="intern-back-actions">
+                  <button type="button" class="btn btn-primary btn-sm intern-full-cert-btn" tabindex="-1"
+                    data-cert-title="Data Analyst Internship Completion"
+                    data-cert-issuer="GWC Data.AI (15 July 2024 – 29 July 2024)"
+                    data-cert-image="assets/webp/gwc-internship-completion.webp">
+                    View Full Certificate
+                  </button>
+                </div>
+              </div>
             </div>
-            <div class="form-group">
-              <label for="email">Email Address</label>
-              <input type="email" id="email" name="email" placeholder="your@email.com" required />
-              <span class="form-error" id="emailError"></span>
+          </article>
+
+          <article class="exp-card intern-flip-card reveal">
+            <div class="intern-flip-inner">
+              <div class="intern-flip-front">
+                <div class="exp-header">
+                  <h3 class="exp-role">Python and AI/ML Internship Training</h3>
+                  <p class="exp-company">Yhills</p>
+                  <div class="exp-meta">
+                    <span>2024</span>
+                    <span>Online</span>
+                  </div>
+                </div>
+                <ul class="detail-list" style="margin-bottom:16px;">
+                  <li>Learned Python fundamentals.</li>
+                  <li>Gained foundational knowledge of AI and machine learning.</li>
+                  <li>Practiced data cleaning and preprocessing.</li>
+                  <li>Participated in technical training sessions.</li>
+                </ul>
+                <div class="intern-front-footer">
+                  <div class="tech-tags">
+                    <span class="tech-tag">Python</span>
+                    <span class="tech-tag">AI/ML Foundations</span>
+                    <span class="tech-tag">Data Preprocessing</span>
+                  </div>
+                  <button type="button" class="intern-flip-btn" aria-expanded="false"
+                    aria-label="Flip card to view Yhills internship certificates">
+                    View Certificates (2) &#8635;
+                  </button>
+                </div>
+              </div>
+
+              <div class="intern-flip-back" aria-hidden="true">
+                <div class="intern-back-top">
+                  <div class="intern-cert-tabs" role="tablist" aria-label="Select Yhills certificate">
+                    <button type="button" class="intern-cert-tab active" role="tab" aria-selected="true" tabindex="-1"
+                      data-cert-title="AI Internship Training Completion"
+                      data-cert-issuer="YHills"
+                      data-cert-image="assets/webp/yhills-internship-completion.webp"
+                      data-cert-alt="YHills AI Internship Training Completion certificate">
+                      Training
+                    </button>
+                    <button type="button" class="intern-cert-tab" role="tab" aria-selected="false" tabindex="-1"
+                      data-cert-title="AI Project Completion"
+                      data-cert-issuer="YHills"
+                      data-cert-image="assets/webp/yhills-project-completion.webp"
+                      data-cert-alt="YHills AI Project Completion certificate">
+                      Project
+                    </button>
+                  </div>
+                  <button type="button" class="intern-flip-btn intern-flip-back-btn" tabindex="-1">
+                    &#8634; Flip Back
+                  </button>
+                </div>
+                <div class="intern-back-media">
+                  <img class="intern-cert-img" src="assets/webp/yhills-internship-completion.webp"
+                    alt="YHills AI Internship Training Completion certificate" width="1200" height="849"
+                    loading="lazy" />
+                </div>
+                <div class="intern-back-actions">
+                  <button type="button" class="btn btn-primary btn-sm intern-full-cert-btn" tabindex="-1"
+                    data-cert-title="AI Internship Training Completion"
+                    data-cert-issuer="YHills"
+                    data-cert-image="assets/webp/yhills-internship-completion.webp">
+                    View Full Certificate
+                  </button>
+                </div>
+              </div>
             </div>
-            <div class="form-group">
-              <label for="subject">Subject</label>
-              <input type="text" id="subject" name="subject" placeholder="What's this about?" />
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 6. EDUCATION ===== -->
+    <section class="section" id="education" aria-labelledby="education-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Academic Background</span>
+          <h2 class="section-title" id="education-heading"><span class="accent">Education</span></h2>
+        </div>
+
+        <div class="edu-grid">
+          <article class="edu-card reveal">
+            <span class="edu-badge">Undergraduate</span>
+            <h3 class="edu-degree">B.E. Computer Science and Engineering</h3>
+            <p class="edu-school">K.S.R. Institute for Engineering and Technology</p>
+            <p class="edu-location">Tiruchengode, Tamil Nadu</p>
+            <div class="edu-meta">
+              <span>2023 &ndash; April 2027</span>
+              <span class="edu-score">CGPA: 8.05/10</span>
             </div>
-            <div class="form-group">
-              <label for="message">Message</label>
-              <textarea id="message" name="message" rows="5" placeholder="Tell me something..." required></textarea>
-              <span class="form-error" id="messageError"></span>
+          </article>
+
+          <article class="edu-card reveal">
+            <span class="edu-badge">Higher Secondary</span>
+            <h3 class="edu-degree">HSC (12th Grade)</h3>
+            <p class="edu-school">Jayarrajesh Matriculation Higher Secondary School</p>
+            <p class="edu-location">Thisaiyanvilai, Tirunelveli, Tamil Nadu</p>
+            <p class="edu-board">Tamil Nadu State Board</p>
+            <div class="edu-meta">
+              <span>Completed: 2023</span>
+              <span class="edu-score">Percentage: 82.83%</span>
             </div>
-            <button type="submit" class="btn btn-primary full-width" id="submitBtn">
-              <i class="fas fa-paper-plane"></i> Send Message
+          </article>
+
+          <article class="edu-card reveal">
+            <span class="edu-badge">Secondary</span>
+            <h3 class="edu-degree">SSLC (10th Grade)</h3>
+            <p class="edu-school">Jayarrajesh Matriculation Higher Secondary School</p>
+            <p class="edu-location">Thisaiyanvilai, Tirunelveli, Tamil Nadu</p>
+            <p class="edu-board">Tamil Nadu State Board</p>
+            <div class="edu-meta">
+              <span>Completed: 2021</span>
+              <span class="edu-score">Result: All Pass</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 7. CERTIFICATIONS ===== -->
+    <section class="section section-alt" id="certificates" aria-labelledby="certs-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Verified Credentials</span>
+          <h2 class="section-title" id="certs-heading"><span class="accent">Certifications</span></h2>
+          <p class="section-subtitle">
+            Industry-recognized cloud, analytics, NPTEL, and Java certifications organized by provider and level. Select any card to preview.
+          </p>
+        </div>
+
+        <div class="certs-grid">
+          <!-- 1. AWS -->
+          <button type="button" class="cert-card reveal"
+            data-cert-title="AWS Certified Solutions Architect - Associate"
+            data-cert-issuer="Amazon Web Services"
+            data-cert-image="assets/webp/aws-solutions-architect.webp">
+            <div class="cert-thumb">
+              <picture>
+                <source srcset="assets/webp/aws-solutions-architect.webp" type="image/webp" />
+                <img src="assets/aws-solutions-architect.jpeg" alt="AWS Certified Solutions Architect Associate certificate" width="1200" height="927" loading="lazy" />
+              </picture>
+            </div>
+            <div class="cert-body">
+              <h3 class="cert-title">AWS Certified Solutions Architect - Associate</h3>
+              <p class="cert-issuer">Amazon Web Services</p>
+              <span class="cert-action">Preview Certificate &rarr;</span>
+            </div>
+          </button>
+
+          <button type="button" class="cert-card reveal"
+            data-cert-title="AWS Certified Cloud Practitioner"
+            data-cert-issuer="Amazon Web Services"
+            data-cert-image="assets/webp/aws-certified-cloud-practitioner.webp">
+            <div class="cert-thumb">
+              <picture>
+                <source srcset="assets/webp/aws-certified-cloud-practitioner.webp" type="image/webp" />
+                <img src="assets/aws-certified-cloud-practitioner.jpeg" alt="AWS Certified Cloud Practitioner certificate" width="1200" height="927" loading="lazy" />
+              </picture>
+            </div>
+            <div class="cert-body">
+              <h3 class="cert-title">AWS Certified Cloud Practitioner</h3>
+              <p class="cert-issuer">Amazon Web Services</p>
+              <span class="cert-action">Preview Certificate &rarr;</span>
+            </div>
+          </button>
+
+          <!-- 2. Microsoft -->
+          <button type="button" class="cert-card reveal"
+            data-cert-title="Microsoft Power BI Data Analyst Associate (PL-300)"
+            data-cert-issuer="Microsoft"
+            data-cert-image="assets/webp/microsoft-power-bi-pl300.webp">
+            <div class="cert-thumb">
+              <picture>
+                <source srcset="assets/webp/microsoft-power-bi-pl300.webp" type="image/webp" />
+                <img src="assets/microsoft-power-bi-pl300.jpeg" alt="Microsoft Power BI Data Analyst Associate PL-300 certificate" width="1200" height="927" loading="lazy" />
+              </picture>
+            </div>
+            <div class="cert-body">
+              <h3 class="cert-title">Microsoft Power BI Data Analyst Associate (PL-300)</h3>
+              <p class="cert-issuer">Microsoft</p>
+              <span class="cert-action">Preview Certificate &rarr;</span>
+            </div>
+          </button>
+
+          <button type="button" class="cert-card reveal"
+            data-cert-title="Microsoft Certified: Azure Administrator Associate"
+            data-cert-issuer="Microsoft"
+            data-cert-image="assets/webp/azure-administrator.webp">
+            <div class="cert-thumb">
+              <picture>
+                <source srcset="assets/webp/azure-administrator.webp" type="image/webp" />
+                <img src="assets/azure-administrator.jpeg" alt="Microsoft Certified Azure Administrator Associate certificate" width="1200" height="927" loading="lazy" />
+              </picture>
+            </div>
+            <div class="cert-body">
+              <h3 class="cert-title">Microsoft Certified: Azure Administrator Associate</h3>
+              <p class="cert-issuer">Microsoft</p>
+              <span class="cert-action">Preview Certificate &rarr;</span>
+            </div>
+          </button>
+
+          <button type="button" class="cert-card reveal"
+            data-cert-title="Microsoft Certified: Fabric Data Engineer Associate"
+            data-cert-issuer="Microsoft"
+            data-cert-image="assets/webp/microsoft-fabric-data-engineer.webp">
+            <div class="cert-thumb">
+              <picture>
+                <source srcset="assets/webp/microsoft-fabric-data-engineer.webp" type="image/webp" />
+                <img src="assets/microsoft-fabric-data-engineer.jpeg" alt="Microsoft Certified Fabric Data Engineer Associate certificate" width="1200" height="848" loading="lazy" />
+              </picture>
+            </div>
+            <div class="cert-body">
+              <h3 class="cert-title">Microsoft Certified: Fabric Data Engineer Associate</h3>
+              <p class="cert-issuer">Microsoft</p>
+              <span class="cert-action">Preview Certificate &rarr;</span>
+            </div>
+          </button>
+
+          <button type="button" class="cert-card reveal"
+            data-cert-title="Microsoft Certified: Fabric Analytics Engineer Associate"
+            data-cert-issuer="Microsoft"
+            data-cert-image="assets/webp/microsoft-fabric-analytics.webp">
+            <div class="cert-thumb">
+              <picture>
+                <source srcset="assets/webp/microsoft-fabric-analytics.webp" type="image/webp" />
+                <img src="assets/microsoft-fabric-analytics.jpeg" alt="Microsoft Certified Fabric Analytics Engineer Associate certificate" width="1200" height="848" loading="lazy" />
+              </picture>
+            </div>
+            <div class="cert-body">
+              <h3 class="cert-title">Microsoft Certified: Fabric Analytics Engineer Associate</h3>
+              <p class="cert-issuer">Microsoft</p>
+              <span class="cert-action">Preview Certificate &rarr;</span>
+            </div>
+          </button>
+        </div>
+
+        <div class="expand-toggle-wrap">
+          <button type="button" class="btn btn-outline btn-sm" id="toggleAdditionalCerts" aria-expanded="false"
+            aria-controls="additionalCertsPanel">
+            <span class="toggle-label">View Additional Certifications (9)</span>
+          </button>
+        </div>
+
+        <div class="additional-certs-panel" id="additionalCertsPanel" hidden>
+          <div class="certs-grid">
+            <!-- 3. Tableau -->
+            <button type="button" class="cert-card"
+              data-cert-title="Tableau Data Analytics"
+              data-cert-issuer="Tableau"
+              data-cert-image="assets/webp/tableau-data-analytics.webp">
+              <div class="cert-thumb">
+                <img src="assets/webp/tableau-data-analytics.webp" alt="Tableau Data Analytics certificate" width="1200" height="674" loading="lazy" />
+              </div>
+              <div class="cert-body">
+                <h3 class="cert-title">Tableau Data Analytics</h3>
+                <p class="cert-issuer">Tableau</p>
+                <span class="cert-action">Preview Certificate &rarr;</span>
+              </div>
             </button>
-            <div class="form-success" id="formSuccess">
-              <i class="fas fa-check-circle"></i> Message sent! I'll get back to you soon.
-            </div>
-          </form>
+
+            <!-- 4. Oracle (Professional -> Associate -> Foundational) -->
+            <button type="button" class="cert-card"
+              data-cert-title="OCI Data Science Professional"
+              data-cert-issuer="Oracle"
+              data-cert-image="assets/webp/oci-data-science-professional.webp">
+              <div class="cert-thumb">
+                <img src="assets/webp/oci-data-science-professional.webp" alt="Oracle OCI Data Science Professional certificate" width="1200" height="927" loading="lazy" />
+              </div>
+              <div class="cert-body">
+                <h3 class="cert-title">OCI Data Science Professional</h3>
+                <p class="cert-issuer">Oracle</p>
+                <span class="cert-action">Preview Certificate &rarr;</span>
+              </div>
+            </button>
+
+            <button type="button" class="cert-card"
+              data-cert-title="Oracle Cloud Infrastructure 2025 Certified Architect Associate"
+              data-cert-issuer="Oracle"
+              data-cert-image="assets/webp/oci-architect-associate.webp">
+              <div class="cert-thumb">
+                <img src="assets/webp/oci-architect-associate.webp" alt="Oracle Cloud Infrastructure Certified Architect Associate certificate" width="1200" height="927" loading="lazy" />
+              </div>
+              <div class="cert-body">
+                <h3 class="cert-title">OCI Architect Associate</h3>
+                <p class="cert-issuer">Oracle</p>
+                <span class="cert-action">Preview Certificate &rarr;</span>
+              </div>
+            </button>
+
+            <button type="button" class="cert-card"
+              data-cert-title="Oracle Cloud Infrastructure 2025 Certified Foundations Associate"
+              data-cert-issuer="Oracle"
+              data-cert-image="assets/webp/oci-foundations-associate.webp">
+              <div class="cert-thumb">
+                <img src="assets/webp/oci-foundations-associate.webp" alt="Oracle OCI Foundations Associate certificate" width="1200" height="927" loading="lazy" />
+              </div>
+              <div class="cert-body">
+                <h3 class="cert-title">OCI Foundations Associate</h3>
+                <p class="cert-issuer">Oracle</p>
+                <span class="cert-action">Preview Certificate &rarr;</span>
+              </div>
+            </button>
+
+            <button type="button" class="cert-card"
+              data-cert-title="Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate"
+              data-cert-issuer="Oracle"
+              data-cert-image="assets/webp/oci-ai-foundations-associate.webp">
+              <div class="cert-thumb">
+                <img src="assets/webp/oci-ai-foundations-associate.webp" alt="Oracle OCI AI Foundations Associate certificate" width="1200" height="927" loading="lazy" />
+              </div>
+              <div class="cert-body">
+                <h3 class="cert-title">OCI AI Foundations Associate</h3>
+                <p class="cert-issuer">Oracle</p>
+                <span class="cert-action">Preview Certificate &rarr;</span>
+              </div>
+            </button>
+
+            <button type="button" class="cert-card"
+              data-cert-title="Agentic AI Certified Foundations Associate"
+              data-cert-issuer="Oracle"
+              data-cert-image="assets/webp/oci-agent.webp">
+              <div class="cert-thumb">
+                <img src="assets/webp/oci-agent.webp" alt="Oracle Agentic AI Certified Foundations Associate certificate" width="1200" height="927" loading="lazy" />
+              </div>
+              <div class="cert-body">
+                <h3 class="cert-title">Agentic AI Foundations Associate</h3>
+                <p class="cert-issuer">Oracle</p>
+                <span class="cert-action">Preview Certificate &rarr;</span>
+              </div>
+            </button>
+
+            <!-- 5. NPTEL -->
+            <button type="button" class="cert-card"
+              data-cert-title="NPTEL Cloud Computing"
+              data-cert-issuer="NPTEL"
+              data-cert-image="assets/webp/nptel-cloud-computing.webp">
+              <div class="cert-thumb">
+                <img src="assets/webp/nptel-cloud-computing.webp" alt="NPTEL Cloud Computing certificate" width="1200" height="859" loading="lazy" />
+              </div>
+              <div class="cert-body">
+                <h3 class="cert-title">NPTEL Cloud Computing</h3>
+                <p class="cert-issuer">NPTEL</p>
+                <span class="cert-action">Preview Certificate &rarr;</span>
+              </div>
+            </button>
+
+            <button type="button" class="cert-card"
+              data-cert-title="NPTEL Data Analytics with Python — Elite 70%"
+              data-cert-issuer="NPTEL"
+              data-cert-image="assets/webp/nptel-data-analytics-python.webp">
+              <div class="cert-thumb">
+                <img src="assets/webp/nptel-data-analytics-python.webp" alt="NPTEL Data Analytics with Python Elite 70 percent certificate" width="1200" height="859" loading="lazy" />
+              </div>
+              <div class="cert-body">
+                <h3 class="cert-title">NPTEL Data Analytics with Python &mdash; Elite 70%</h3>
+                <p class="cert-issuer">NPTEL</p>
+                <span class="cert-action">Preview Certificate &rarr;</span>
+              </div>
+            </button>
+
+            <!-- 6. Java — LearnQuest / Coursera -->
+            <button type="button" class="cert-card"
+              data-cert-title="Professional Core Java"
+              data-cert-issuer="LearnQuest, Coursera"
+              data-cert-image="assets/webp/coursera-core-java.webp">
+              <div class="cert-thumb">
+                <img src="assets/webp/coursera-core-java.webp" alt="Professional Core Java LearnQuest Coursera certificate" width="1200" height="927" loading="lazy" />
+              </div>
+              <div class="cert-body">
+                <h3 class="cert-title">Professional Core Java</h3>
+                <p class="cert-issuer">LearnQuest, Coursera</p>
+                <span class="cert-action">Preview Certificate &rarr;</span>
+              </div>
+            </button>
+          </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ===== FOOTER ===== -->
+    <!-- ===== 8. ACHIEVEMENTS ===== -->
+    <section class="section" id="achievements" aria-labelledby="achievements-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Participation &amp; Contributions</span>
+          <h2 class="section-title" id="achievements-heading"><span class="accent">Achievements</span></h2>
+        </div>
+
+        <div class="achievements-grid">
+          <article class="achievement-card reveal">
+            <div class="achievement-icon" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="16 18 22 12 16 6" />
+                <polyline points="8 6 2 12 8 18" />
+              </svg>
+            </div>
+            <div>
+              <h3 class="achievement-title">Future &times; Hackathon</h3>
+              <p class="achievement-meta">Praskla Technology &middot; 2025</p>
+              <p class="achievement-desc">
+                Participated in the hackathon and contributed to frontend development for the team prototype.
+              </p>
+            </div>
+          </article>
+
+          <article class="achievement-card reveal">
+            <div class="achievement-icon" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                <polyline points="14 2 14 8 20 8" />
+                <line x1="16" y1="13" x2="8" y2="13" />
+                <line x1="16" y1="17" x2="8" y2="17" />
+              </svg>
+            </div>
+            <div>
+              <h3 class="achievement-title">FIESTAA&rsquo;25 Paper Presentation</h3>
+              <p class="achievement-meta">KPR Institute of Engineering and Technology &middot; 2025</p>
+              <p class="achievement-desc">
+                Presented a technical paper on &ldquo;AI for Future&rdquo; at the inter-collegiate symposium.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 9. CONTACT ===== -->
+    <section class="section section-alt" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Get In Touch</span>
+          <h2 class="section-title" id="contact-heading">Contact <span class="accent">Me</span></h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card reveal">
+            <h3>Direct Contact</h3>
+            <p>
+              Open to software engineering internships, Java Developer, Java Full Stack Developer, and Associate Software
+              Engineer opportunities.
+            </p>
+
+            <div class="contact-list">
+              <div class="contact-item">
+                <div class="contact-item-icon" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="2" y="4" width="20" height="16" rx="2" />
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                  </svg>
+                </div>
+                <div>
+                  <span class="contact-item-label">Email</span>
+                  <a href="mailto:rsutherson800@gmail.com" class="contact-item-val">rsutherson800@gmail.com</a>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-item-icon" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                    <circle cx="12" cy="10" r="3" />
+                  </svg>
+                </div>
+                <div>
+                  <span class="contact-item-label">Location</span>
+                  <span class="contact-item-val">Tamil Nadu, India</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-direct-actions">
+              <a href="mailto:rsutherson800@gmail.com" class="btn btn-primary btn-sm">Email Directly</a>
+              <button type="button" class="btn btn-outline btn-sm" id="copyEmailBtn">Copy Email</button>
+              <a href="https://www.linkedin.com/in/sutherson-r/" target="_blank" rel="noopener noreferrer"
+                class="btn btn-outline btn-sm">LinkedIn</a>
+              <a href="https://github.com/Suther2005" target="_blank" rel="noopener noreferrer"
+                class="btn btn-outline btn-sm">GitHub</a>
+            </div>
+            <p class="copy-feedback" id="copyFeedback" role="status" aria-live="polite"></p>
+          </div>
+
+          <div class="contact-card reveal">
+            <h3>Draft an Email</h3>
+            <p>
+              This static site does not use a third-party form backend; submitting opens your default email client with your message pre-filled.
+            </p>
+            <form id="contactForm" novalidate>
+              <div class="form-group">
+                <label for="contactName">Full Name</label>
+                <input type="text" id="contactName" name="name" placeholder="Your name" required autocomplete="name" />
+                <span class="form-error" id="nameError" role="alert"></span>
+              </div>
+              <div class="form-group">
+                <label for="contactEmail">Your Email Address</label>
+                <input type="email" id="contactEmail" name="email" placeholder="you@example.com" required autocomplete="email" />
+                <span class="form-error" id="emailError" role="alert"></span>
+              </div>
+              <div class="form-group">
+                <label for="contactSubject">Subject</label>
+                <input type="text" id="contactSubject" name="subject" placeholder="Internship / Entry-Level Role" />
+              </div>
+              <div class="form-group">
+                <label for="contactMessage">Message</label>
+                <textarea id="contactMessage" name="message" rows="4" placeholder="Write your message..." required></textarea>
+                <span class="form-error" id="messageError" role="alert"></span>
+              </div>
+              <button type="submit" class="btn btn-primary" style="width:100%;">Open Email Client</button>
+              <p class="form-note" id="formStatus" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== 11. FOOTER ===== -->
   <footer class="footer">
     <div class="container">
       <div class="footer-grid">
         <div class="footer-brand">
-          <a href="#home" class="nav-logo footer-logo">SUTHERSON <span class="accent">R</span></a>
-          <p class="footer-tagline">Building code with purpose,<br>solving problems with passion.</p>
-          <div class="footer-socials">
-            <a href="https://www.linkedin.com/in/suthersonr" target="_blank" rel="noopener noreferrer"
-              class="social-icon sm"><i class="fab fa-linkedin-in"></i></a>
-            <a href="https://github.com/Suther2005" target="_blank" rel="noopener noreferrer" class="social-icon sm"><i
-                class="fab fa-github"></i></a>
-            <a href="https://www.instagram.com/call_me_sutherson" target="_blank" rel="noopener noreferrer"
-              class="social-icon sm"><i class="fab fa-instagram"></i></a>
-            <a href="mailto:rsutherson800@gmail.com" class="social-icon sm"><i class="fas fa-envelope"></i></a>
-          </div>
+          <a href="#home" class="nav-logo">SUTHERSON <span class="accent">R.</span></a>
+          <p>
+            Aspiring Java Software Engineer &middot; B.E. Computer Science and Engineering (2027), K.S.R. Institute for
+            Engineering and Technology.
+          </p>
         </div>
-        <div class="footer-links-col">
-          <h5>Quick Links</h5>
+
+        <div class="footer-col">
+          <h4>Navigation</h4>
           <ul>
             <li><a href="#home">Home</a></li>
             <li><a href="#about">About</a></li>
             <li><a href="#skills">Skills</a></li>
             <li><a href="#projects">Projects</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#certificates">Certifications</a></li>
+            <li><a href="#achievements">Achievements</a></li>
             <li><a href="#contact">Contact</a></li>
           </ul>
         </div>
-        <div class="footer-links-col">
-          <h5>Sections</h5>
+
+        <div class="footer-col">
+          <h4>Connect</h4>
           <ul>
-            <li><a href="#experience">Experience</a></li>
-            <li><a href="#education">Education</a></li>
-            <li><a href="#certificates">Certificates</a></li>
-          </ul>
-        </div>
-        <div class="footer-links-col">
-          <h5>Contact Info</h5>
-          <ul>
-            <li><i class="fas fa-envelope"></i> rsutherson800@gmail.com</li>
-            <li><i class="fas fa-map-pin"></i> Thisaiyanvilai, Tirunelveli, Tamil Nadu, India</li>
-            <li><i class="fas fa-graduation-cap"></i> KSR Institute for Engineering & Technology</li>
+            <li><a href="https://github.com/Suther2005" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+            <li><a href="https://www.linkedin.com/in/sutherson-r/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+            <li><a href="mailto:rsutherson800@gmail.com">rsutherson800@gmail.com</a></li>
+            <li>Tamil Nadu, India</li>
           </ul>
         </div>
       </div>
+
       <div class="footer-bottom">
-        <p>© 2026 <span class="accent">SUTHERSON R</span>. Crafted with <i class="fas fa-heart accent-icon"></i> in
-          Tamil Nadu.</p>
-        <a href="#home" class="back-to-top" id="backToTop" aria-label="Back to top">
-          <i class="fas fa-arrow-up"></i>
+        <span>&copy; 2026 Sutherson R. All rights reserved.</span>
+        <a href="#home" class="back-to-top" aria-label="Back to top">
+          <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+            <polyline points="18 15 12 9 6 15" />
+          </svg>
         </a>
       </div>
     </div>
   </footer>
 
-  <!-- AOS -->
-  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js" defer></script>
+  <!-- Accessible Certificate Modal -->
+  <div class="modal-overlay" id="certModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal-box">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Close certificate preview">
+        <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
+      <img id="modalImage" class="modal-cert-image" width="1200" height="900" alt="Certificate preview" />
+      <div id="modalFallback" class="modal-cert-fallback" style="display:none;">
+        <svg class="icon" style="width:40px;height:40px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="12" cy="8" r="6" />
+          <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11" />
+        </svg>
+        <span>Certificate image asset not available locally.</span>
+      </div>
+      <h3 class="modal-title" id="modalTitle"></h3>
+      <p class="modal-issuer" id="modalIssuer"></p>
+    </div>
+  </div>
+
   <script src="script.js" defer></script>
 </body>
 

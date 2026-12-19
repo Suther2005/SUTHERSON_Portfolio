@@ -1,0 +1,17 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+*.swp
+*.tmp
+
+# Local backups & logs
+backup_*/
+*.log
+*.bak
+
+# Node / Python caches
+node_modules/
+__pycache__/
+*.pyc
+.pytest_cache/
